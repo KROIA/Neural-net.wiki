@@ -3,17 +3,17 @@
 * [Home](https://github.com/KROIA/Net/wiki)
 
 ***
+# Theory
+* [What is a neural network?](https://github.com/KROIA/Net/wiki/What-is-a-neural-network%3F)
+* [What is a neuron](https://github.com/KROIA/Net/wiki/What-is-a-neuron%3F)
+* [The activation function](https://github.com/KROIA/Net/wiki/The-activation-function)
+
+***
 # Tutorials
 * [basic net]()
 ## Learning algorithm
 * Supervised learning [Backpropagation](https://github.com/KROIA/Net/wiki/Tutorial-Backpropagation)
 * Unsupervised learning [Genetic](https://github.com/KROIA/Net/wiki/Tutorial-Genetic)
-
-***
-# Theory
-* [What is a neural network?](https://github.com/KROIA/Net/wiki/What-is-a-neural-network%3F)
-* [What is a neuron](https://github.com/KROIA/Net/wiki/What-is-a-neuron%3F)
-* [The activation function](https://github.com/KROIA/Net/wiki/The-activation-function)
 
 ***
 # Library
