@@ -1,6 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/KROIA/Net/wiki)
+* [Installation](https://github.com/KROIA/Net/wiki/Installation)
 
 ***
 # Theory
