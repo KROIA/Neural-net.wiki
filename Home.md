@@ -4,6 +4,7 @@ Net is a library which let you make your own neural networks.
 **Wiki**
 
 * [Home](https://github.com/KROIA/Net/wiki)
+* [Installation](https://github.com/KROIA/Net/wiki/Installation)
 
 ***
 # Theory
