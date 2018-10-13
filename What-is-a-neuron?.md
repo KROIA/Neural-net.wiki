@@ -8,4 +8,4 @@ this calculates the output signal of the neuron.
 <img src="https://github.com/KROIA/Net/blob/master/WikiPictures/Neuron.png" width="1000">  
 
 ***
-# Activation function
+# [Activation function](https://github.com/KROIA/Neural-net/wiki/The-activation-function)
