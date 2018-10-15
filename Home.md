@@ -19,7 +19,11 @@ Net is a library which let you make your own neural networks.
 * Supervised learning [Backpropagation](https://github.com/KROIA/Net/wiki/Tutorial-Backpropagation)
 * Unsupervised learning [Genetic](https://github.com/KROIA/Net/wiki/Tutorial-Genetic)
 
+## Examples
+* [X-OR_Backprogagation](https://github.com/KROIA/Neural-net/wiki/X-OR_Backpropagation)
+
 ***
 # Library
 * [Net](https://github.com/KROIA/Net/wiki/Net)
 * [Neuron](https://github.com/KROIA/Net/wiki/Neuron)
+* [BackpropNet](https://github.com/KROIA/Neural-net/wiki/BackpropNet)
