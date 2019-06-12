@@ -1,4 +1,4 @@
-# Librariy Net
+# Library Net
 Net is a library which let you make your own neural networks.
 
 # [Installation](https://github.com/KROIA/Net/wiki/Installation)
